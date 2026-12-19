@@ -15,7 +15,7 @@
    <name>OpenNMS :: Provisioning Integration Server :: Plugins :: XLS</name>
 
    <properties>
-      <apachePoiVersion>6.0.0</apachePoiVersion>
+      <apachePoiVersion>6.0.1</apachePoiVersion>
    </properties>
 
    <dependencies>
