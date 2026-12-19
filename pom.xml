@@ -41,7 +41,7 @@
         <httpComponentsVersion>4.5.14</httpComponentsVersion>
         <ivyVersion>2.6.0</ivyVersion>
         <angusActivationVersion>2.0.3</angusActivationVersion>
-        <glassfishJaxbVersion>4.0.9</glassfishJaxbVersion>
+        <glassfishJaxbVersion>4.0.10</glassfishJaxbVersion>
         <jakartaXmlBindApiVersion>4.0.6</jakartaXmlBindApiVersion>
         <jaxbVersion>4.0.16</jaxbVersion>
         <jettyServerVersion>12.1.16</jettyServerVersion>
