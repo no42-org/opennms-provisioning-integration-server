@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25.0.5_8-jre-ubi10-minimal
+FROM eclipse-temurin:25.0.5.1_2-jre-ubi10-minimal
 
 ARG OPENNMS_PRIS_VERSION=SNAPSHOT
 ARG OPENNMS_PRIS_HOME=/opt/opennms-pris
